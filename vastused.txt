@@ -13,7 +13,8 @@ Mis valemiga saab isiku nime kujul "PERENIMI, Eesnimi"?
 
 4. Kasutaja sisestab arvu. 
 Millist Python käsku saab kasutada, et see arv kahekordistada ja väljastada tulemuse?
-
+x = float(input("Sisesta arv: "))
+print(x * 2)
 
 5. Kasutaja sisestab arvu. Millist Python käsku või tingimuslauset saab kasutada, 
 et öelda, kas see arv on positiivne või negatiivne?
