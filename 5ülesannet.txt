@@ -9,7 +9,7 @@ Mis valemiga saab isiku nime kujul "PERENIMI, Eesnimi"?
 
 3. küsimus: Lahtris E4 on antud telefoninumber kujul "555-1234".
  Mis valemiga saab teada, mitu tähemärki on telefoninumbris?
-
+=LEN(E4)
 
 4. Kasutaja sisestab arvu. 
 Millist Python käsku saab kasutada, et see arv kahekordistada ja väljastada tulemuse?
