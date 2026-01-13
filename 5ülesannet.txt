@@ -1,7 +1,7 @@
 
 1. küsimus: Lahtris C3 on antud sünnikuupäev kujul "13.01.2026".
  Mis valemiga saab leida kuu numbri?
-
+=MONTH(C3)
 
 2. küsimus: Lahtris A5 on eesnimi ja B5 on perenimi. 
 Mis valemiga saab isiku nime kujul "PERENIMI, Eesnimi"?
