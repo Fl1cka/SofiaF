@@ -1,19 +1,28 @@
 
 1. küsimus: Lahtris C3 on antud sünnikuupäev kujul "13.01.2026".
  Mis valemiga saab leida kuu numbri?
-
+=MONTH(C3)
 
 2. küsimus: Lahtris A5 on eesnimi ja B5 on perenimi. 
 Mis valemiga saab isiku nime kujul "PERENIMI, Eesnimi"?
-
+=UPPER(B5)&", "&A5
 
 3. küsimus: Lahtris E4 on antud telefoninumber kujul "555-1234".
  Mis valemiga saab teada, mitu tähemärki on telefoninumbris?
-
+=LEN(E4)
 
 4. Kasutaja sisestab arvu. 
 Millist Python käsku saab kasutada, et see arv kahekordistada ja väljastada tulemuse?
-
+arv = int(input("Sisesta arv: "))
+print(arv * 2)
 
 5. Kasutaja sisestab arvu. Millist Python käsku või tingimuslauset saab kasutada, 
 et öelda, kas see arv on positiivne või negatiivne?
+arv = int(input())
+
+if arv > 0:
+    print("positiivne")
+elif arv < 0:
+    print("negatiivne")
+else:
+    print("null")
