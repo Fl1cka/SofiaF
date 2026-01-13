@@ -5,7 +5,7 @@
 
 2. küsimus: Lahtris A5 on eesnimi ja B5 on perenimi. 
 Mis valemiga saab isiku nime kujul "PERENIMI, Eesnimi"?
-
+=UPPER(B5) & ", " & A5
 
 3. küsimus: Lahtris E4 on antud telefoninumber kujul "555-1234".
  Mis valemiga saab teada, mitu tähemärki on telefoninumbris?
