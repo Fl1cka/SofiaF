@@ -1,0 +1,21 @@
+1. Lahtris C3 on sünnikuupäev "13.01.2026". Kuu numbri leidmine Excelis:
+=MONTH(C3)
+
+2. Lahtris A5 eesnimi ja B5 perenimi, vorming "PERENIMI, Eesnimi":
+=UPPER(B5) & ", " & A5
+
+3. Lahtris E4 on telefoninumber "555-1234". Tähemärkide arvu leidmine:
+=LEN(E4)
+
+4. Python: kasutaja sisestab arvu, kahekordistamine ja tulemuse väljastamine:
+x = float(input("Sisesta arv: "))
+print(x * 2)
+
+5. Python: kontroll, kas arv on positiivne või negatiivne:
+x = float(input("Sisesta arv: "))
+if x > 0:
+    print("Arv on positiivne")
+elif x < 0:
+    print("Arv on negatiivne")
+else:
+    print("Arv on null")
