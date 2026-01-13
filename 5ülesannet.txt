@@ -18,3 +18,11 @@ print(arv * 2)
 
 5. Kasutaja sisestab arvu. Millist Python käsku või tingimuslauset saab kasutada, 
 et öelda, kas see arv on positiivne või negatiivne?
+arv = int(input())
+
+if arv > 0:
+    print("positiivne")
+elif arv < 0:
+    print("negatiivne")
+else:
+    print("null")
